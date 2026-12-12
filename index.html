@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agent Deep Dive – Claude Code auf Deutsch erklärt</title>
+  <meta name="claude:search" content="Dunkle One-Page-Website für einen deutschsprachigen YouTube-Kanal über Claude Code. Großer Einstieg mit animiertem Terminal, Abschnitt über den Kanal, drei Videokarten und ein Abonnieren-Button. Landingpage im Stil eines Entwickler-Kanals.">
+  <meta name="description" content="Agent Deep Dive: der YouTube-Kanal, der Claude Code auf Deutsch erklärt. Tutorials, Workflows und Praxisbeispiele.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#start" class="nav__logo">
+        <span class="nav__mark">&gt;_</span> <span class="nav__name">Agent Deep Dive</span>
+      </a>
+      <nav class="nav__links" aria-label="Hauptnavigation">
+        <a href="#ueber">Über den Kanal</a>
+        <a href="#videos">Videos</a>
+        <a href="https://www.youtube.com/channel/UCEPrxXQ1LguZ6ERdcPF8zrg" target="_blank" rel="noopener" class="btn btn--small">Abonnieren</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="start">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <p class="eyebrow">YouTube-Kanal · auf Deutsch</p>
+          <h1 class="hero__title">Agent<br><span class="gradient">Deep Dive</span></h1>
+          <p class="hero__slogan">Claude Code verstehen. Klar erklärt, auf Deutsch, direkt aus der Praxis.</p>
+          <div class="hero__actions">
+            <a href="https://www.youtube.com/channel/UCEPrxXQ1LguZ6ERdcPF8zrg" target="_blank" rel="noopener" class="btn btn--primary">
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z"/></svg>
+              Kanal abonnieren
+            </a>
+            <a href="#videos" class="btn btn--ghost">Neueste Videos ansehen</a>
+          </div>
+        </div>
+
+        <div class="terminal" aria-hidden="true">
+          <div class="terminal__bar">
+            <span></span><span></span><span></span>
+            <p>~/projekt</p>
+          </div>
+          <pre class="terminal__body"><code id="terminal-output"></code><span class="cursor">▋</span></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- Über den Kanal -->
+    <section class="section" id="ueber">
+      <div class="container">
+        <p class="eyebrow reveal">Über den Kanal</p>
+        <h2 class="section__title reveal">Worum es bei Agent Deep Dive geht</h2>
+        <p class="section__lead reveal">
+          Claude Code ist mehr als ein Chatbot im Terminal: Es liest deinen Code, plant Änderungen,
+          führt Befehle aus und arbeitet mit dir zusammen an echten Projekten. Auf diesem Kanal zeige ich
+          Schritt für Schritt, wie du das Werkzeug wirklich nutzt, ohne Fachchinesisch und komplett auf Deutsch.
+        </p>
+
+        <div class="features">
+          <article class="feature reveal">
+            <div class="feature__icon">01</div>
+            <h3>Grundlagen</h3>
+            <p>Installation, erste Befehle und wie Claude Code in deinem Projekt denkt und arbeitet.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="feature__icon">02</div>
+            <h3>Workflows</h3>
+            <p>Hooks, Slash-Befehle, MCP-Server und Agents: so baust du dir einen Ablauf, der zu dir passt.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="feature__icon">03</div>
+            <h3>Praxis</h3>
+            <p>Echte Projekte von Anfang bis Ende, inklusive Fehlern, Umwegen und dem, was am Ende funktioniert.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Neueste Videos -->
+    <section class="section section--alt" id="videos">
+      <div class="container">
+        <p class="eyebrow reveal">Neueste Videos</p>
+        <h2 class="section__title reveal">Frisch auf dem Kanal</h2>
+
+        <!-- Video-Karten: Titel, Beschreibung, Länge und Link pro Video anpassen -->
+        <div class="videos">
+          <article class="video video--embed reveal">
+            <div class="video__thumb">
+              <iframe
+                src="https://www.youtube-nocookie.com/embed/cdgK6f8D5xM"
+                title="Blender + Claude Code verbinden: MCP einrichten (Schritt für Schritt)"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen></iframe>
+            </div>
+            <div class="video__body">
+              <span class="tag">MCP</span>
+              <h3><a href="https://youtu.be/cdgK6f8D5xM" target="_blank" rel="noopener">Blender + Claude Code verbinden: MCP einrichten (Schritt für Schritt)</a></h3>
+              <p>Wie du Blender über einen MCP-Server mit Claude Code verbindest und alles Schritt für Schritt einrichtest.</p>
+            </div>
+          </article>
+
+          <a class="video reveal" href="https://www.youtube.com/channel/UCEPrxXQ1LguZ6ERdcPF8zrg" target="_blank" rel="noopener">
+            <div class="video__thumb video__thumb--2">
+              <span class="video__play" aria-hidden="true"></span>
+              <span class="video__duration">18:02</span>
+            </div>
+            <div class="video__body">
+              <span class="tag">Workflow</span>
+              <h3>CLAUDE.md richtig nutzen: Projektwissen für den Agenten</h3>
+              <p>Wie du Claude Code dauerhaft beibringst, wie dein Projekt aufgebaut ist und was dir wichtig ist.</p>
+            </div>
+          </a>
+
+          <a class="video reveal" href="https://www.youtube.com/channel/UCEPrxXQ1LguZ6ERdcPF8zrg" target="_blank" rel="noopener">
+            <div class="video__thumb video__thumb--3">
+              <span class="video__play" aria-hidden="true"></span>
+              <span class="video__duration">24:47</span>
+            </div>
+            <div class="video__body">
+              <span class="tag">Deep Dive</span>
+              <h3>MCP-Server erklärt: Claude Code mit deinen Tools verbinden</h3>
+              <p>Was das Model Context Protocol ist und wie du eigene Werkzeuge anbindest.</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Abonnieren -->
+    <section class="section cta" id="abonnieren">
+      <div class="container cta__inner reveal">
+        <h2 class="section__title">Kein Video mehr verpassen</h2>
+        <p class="section__lead">Neue Deep Dives zu Claude Code, direkt in deinem Feed.</p>
+        <a href="https://www.youtube.com/channel/UCEPrxXQ1LguZ6ERdcPF8zrg" target="_blank" rel="noopener" class="btn btn--primary btn--large">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z"/></svg>
+          Jetzt auf YouTube abonnieren
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year"></span> Agent Deep Dive</p>
+      <a href="https://www.youtube.com/channel/UCEPrxXQ1LguZ6ERdcPF8zrg" target="_blank" rel="noopener">YouTube</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
